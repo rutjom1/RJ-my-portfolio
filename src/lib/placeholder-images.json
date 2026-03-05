@@ -1,3 +1,16 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "Clean healthcare office background",
+      "imageUrl": "https://picsum.photos/seed/healthcare1/1200/800",
+      "imageHint": "healthcare office"
+    },
+    {
+      "id": "project-ai",
+      "description": "AI analysis visualization",
+      "imageUrl": "https://picsum.photos/seed/ai-analysis/600/400",
+      "imageHint": "AI technology"
+    }
+  ]
 }
