@@ -1,6 +1,6 @@
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { ChevronRight, Database, FileText, UserCheck } from "lucide-react";
+import { ChevronRight, Database, FileText, UserCheck, Download } from "lucide-react";
 
 export function Hero() {
   return (
@@ -21,11 +21,15 @@ export function Hero() {
             </div>
 
             <div className="flex flex-wrap gap-4">
-              <Button size="lg" className="rounded-full gap-2 font-semibold shadow-lg shadow-primary/20">
-                View Projects <ChevronRight size={18} />
+              <Button size="lg" className="rounded-full gap-2 font-semibold shadow-lg shadow-primary/20" asChild>
+                <a href="#projects">
+                  View Projects <ChevronRight size={18} />
+                </a>
               </Button>
-              <Button size="lg" variant="outline" className="rounded-full font-semibold">
-                Download Resume
+              <Button size="lg" variant="outline" className="rounded-full font-semibold gap-2" asChild>
+                <a href="/resume.pdf" download="Ruth_Jomy_Resume.pdf">
+                  <Download size={18} /> Download Resume
+                </a>
               </Button>
             </div>
 
